@@ -79,9 +79,7 @@ public class ClickGui extends Screen {
         entry(c, x + 10, y + 196, 104, "Aimbot", Storm.COMBAT.aimbotEnabled ? "ON" : "OFF", Storm.COMBAT.aimbotEnabled,
                 b -> Storm.COMBAT.aimbotEnabled = !Storm.COMBAT.aimbotEnabled);
         entry(c, x + 10, y + 217, 104, "KillAura", Storm.COMBAT.killAuraEnabled ? "ON" : "OFF", Storm.COMBAT.killAuraEnabled,
-                b -> Storm.COMBAT.killAuraEnabled = !Storm.COMBAT.killAuraEnabled);
-        entry(c, x + 10, y + 238, 104, "TriggerBot", Storm.COMBAT.triggerbotEnabled ? "ON" : "OFF", Storm.COMBAT.triggerbotEnabled,
-                b -> Storm.COMBAT.triggerbotEnabled = !Storm.COMBAT.triggerbotEnabled);
+                b -> Storm.COMBAT.killAuraEnabled = !Storm.COMBAT.killAuraEnabled);  
         Hud.str(c, "RShift · закрыть", x + 16, y + H - 52, 0xFF807888);
         Hud.round(c, x + 10, y + H - 38, 104, 28, 7, 0x22FFFFFF);
         if (client.player != null) PlayerSkinDrawer.draw(c, client.player.getSkinTextures(), x + 15, y + H - 33, 18);
